@@ -7,10 +7,20 @@ without side-effects — a pattern that scales cleanly to CI/CD and containers.
 
 import os
 
-GROK_API_KEY: str = os.environ.get("GROK_API_KEY", "")
+# Load .env file if it exists (no extra dependencies needed)
+_env_path = os.path.join(os.path.dirname(__file__), ".env")
+if os.path.exists(_env_path):
+    with open(_env_path) as _f:
+        for _line in _f:
+            _line = _line.strip()
+            if _line and not _line.startswith("#") and "=" in _line:
+                _k, _v = _line.split("=", 1)
+                os.environ.setdefault(_k.strip(), _v.strip().strip('"').strip("'"))
 
-MODEL: str = "grok-3-mini"
-BASE_URL: str = "https://api.x.ai/v1"
+GROQ_API_KEY: str = os.environ.get("GROQ_API_KEY", "")
+
+MODEL: str = "meta-llama/llama-4-maverick-17b-128e-instruct"  # Llama 4, function calling estable en Groq
+BASE_URL: str = "https://api.groq.com/openai/v1"
 MAX_TURNS: int = 5
 MAX_TOKENS: int = 1024
 TEMPERATURE: float = 0.3

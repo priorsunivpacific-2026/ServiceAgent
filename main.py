@@ -15,7 +15,7 @@ import time
 import uuid
 from typing import Any
 
-from openai import OpenAI
+from openai import BadRequestError, InternalServerError, OpenAI
 
 import config
 from agent.conversation import ConversationManager
@@ -29,13 +29,40 @@ from metrics.collector import MetricsCollector, generate_report
 # ---------------------------------------------------------------------------
 
 def _get_client() -> OpenAI:
-    if not config.GROK_API_KEY:
+    if not config.GROQ_API_KEY:
         print(
-            "[ERROR] GROK_API_KEY environment variable is not set.\n"
-            "        Export it before running:  export GROK_API_KEY=your_key_here"
+            "[ERROR] GROQ_API_KEY environment variable is not set.\n"
+            "        Export it before running:  export GROQ_API_KEY=your_key_here"
         )
         sys.exit(1)
-    return OpenAI(api_key=config.GROK_API_KEY, base_url=config.BASE_URL)
+    return OpenAI(api_key=config.GROQ_API_KEY, base_url=config.BASE_URL)
+
+
+def _llm_call(client: OpenAI, with_tools: bool = True, **kwargs) -> Any:
+    """
+    Call the LLM with exponential backoff on 503 and graceful fallback
+    on tool_use_failed (400). Retries up to 4 times before raising.
+    """
+    max_retries = 4
+    for attempt in range(max_retries):
+        try:
+            if with_tools:
+                return client.chat.completions.create(
+                    tools=TOOL_SCHEMAS, tool_choice="auto", **kwargs
+                )
+            else:
+                return client.chat.completions.create(**kwargs)
+        except InternalServerError as e:
+            if attempt == max_retries - 1:
+                raise
+            wait = 2 ** attempt
+            print(f"  [RETRY {attempt+1}/{max_retries}] 503 capacity, waiting {wait}s...")
+            time.sleep(wait)
+        except BadRequestError:
+            if not with_tools:
+                raise
+            # tool_use_failed — retry once without tools
+            return client.chat.completions.create(**kwargs)
 
 
 # ---------------------------------------------------------------------------
@@ -108,13 +135,13 @@ def run_conversation(
         # --- Build messages for LLM call ------------------------------
         messages = [{"role": "system", "content": SYSTEM_PROMPT}] + conv.get_history()
 
-        # --- Call Grok ------------------------------------------------
+        # --- Call Groq ------------------------------------------------
         t0 = time.time()
-        response = client.chat.completions.create(
+        response = _llm_call(
+            client,
+            with_tools=True,
             model=config.MODEL,
             messages=messages,
-            tools=TOOL_SCHEMAS,
-            tool_choice="auto",
             max_tokens=config.MAX_TOKENS,
             temperature=config.TEMPERATURE,
         )
@@ -185,11 +212,11 @@ def run_conversation(
             follow_messages = [{"role": "system", "content": SYSTEM_PROMPT}] + conv._history
 
             t0 = time.time()
-            response = client.chat.completions.create(
+            response = _llm_call(
+                client,
+                with_tools=True,
                 model=config.MODEL,
                 messages=follow_messages,
-                tools=TOOL_SCHEMAS,
-                tool_choice="auto",
                 max_tokens=config.MAX_TOKENS,
                 temperature=config.TEMPERATURE,
             )

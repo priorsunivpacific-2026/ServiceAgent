@@ -23,7 +23,7 @@ help:
 	@echo "    all     seed → test → batch → report"
 	@echo ""
 	@echo "  Environment:"
-	@echo "    GROK_API_KEY   Required for chat and batch targets"
+	@echo "    GROQ_API_KEY   Required for chat and batch targets"
 	@echo "    CUSTOMER       Customer ID for chat mode (default: C001)"
 	@echo ""
 
