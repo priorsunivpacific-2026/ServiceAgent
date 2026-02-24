@@ -1,0 +1,452 @@
+[
+  {
+    "id": "C001",
+    "name": "Alice Smith",
+    "email": "alice.smith@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 1,
+    "lifetime_value": 283.26
+  },
+  {
+    "id": "C002",
+    "name": "Bob Garcia",
+    "email": "bob.garcia@example.com",
+    "plan": "free",
+    "account_status": "active",
+    "open_tickets": 4,
+    "lifetime_value": 190.35
+  },
+  {
+    "id": "C003",
+    "name": "Carlos Johnson",
+    "email": "carlos.johnson@example.com",
+    "plan": "free",
+    "account_status": "active",
+    "open_tickets": 1,
+    "lifetime_value": 26.85
+  },
+  {
+    "id": "C004",
+    "name": "Diana Williams",
+    "email": "diana.williams@example.com",
+    "plan": "free",
+    "account_status": "active",
+    "open_tickets": 5,
+    "lifetime_value": 149.09
+  },
+  {
+    "id": "C005",
+    "name": "Elena Brown",
+    "email": "elena.brown@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 4,
+    "lifetime_value": 270.7
+  },
+  {
+    "id": "C006",
+    "name": "Frank Jones",
+    "email": "frank.jones@example.com",
+    "plan": "free",
+    "account_status": "suspended",
+    "open_tickets": 1,
+    "lifetime_value": 194.53
+  },
+  {
+    "id": "C007",
+    "name": "Grace Miller",
+    "email": "grace.miller@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 2,
+    "lifetime_value": 255.76
+  },
+  {
+    "id": "C008",
+    "name": "Hector Davis",
+    "email": "hector.davis@example.com",
+    "plan": "free",
+    "account_status": "active",
+    "open_tickets": 2,
+    "lifetime_value": 102.57
+  },
+  {
+    "id": "C009",
+    "name": "Iris Wilson",
+    "email": "iris.wilson@example.com",
+    "plan": "basic",
+    "account_status": "suspended",
+    "open_tickets": 4,
+    "lifetime_value": 387.84
+  },
+  {
+    "id": "C010",
+    "name": "James Moore",
+    "email": "james.moore@example.com",
+    "plan": "free",
+    "account_status": "pending",
+    "open_tickets": 2,
+    "lifetime_value": 38.12
+  },
+  {
+    "id": "C011",
+    "name": "Karen Taylor",
+    "email": "karen.taylor@example.com",
+    "plan": "premium",
+    "account_status": "active",
+    "open_tickets": 4,
+    "lifetime_value": 1068.19
+  },
+  {
+    "id": "C012",
+    "name": "Luis Anderson",
+    "email": "luis.anderson@example.com",
+    "plan": "free",
+    "account_status": "active",
+    "open_tickets": 2,
+    "lifetime_value": 172.09
+  },
+  {
+    "id": "C013",
+    "name": "Maria Thomas",
+    "email": "maria.thomas@example.com",
+    "plan": "premium",
+    "account_status": "suspended",
+    "open_tickets": 3,
+    "lifetime_value": 1069.29
+  },
+  {
+    "id": "C014",
+    "name": "Nathan Jackson",
+    "email": "nathan.jackson@example.com",
+    "plan": "free",
+    "account_status": "active",
+    "open_tickets": 2,
+    "lifetime_value": 103.91
+  },
+  {
+    "id": "C015",
+    "name": "Olivia White",
+    "email": "olivia.white@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 5,
+    "lifetime_value": 381.42
+  },
+  {
+    "id": "C016",
+    "name": "Pedro Harris",
+    "email": "pedro.harris@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 5,
+    "lifetime_value": 259.36
+  },
+  {
+    "id": "C017",
+    "name": "Quinn Martin",
+    "email": "quinn.martin@example.com",
+    "plan": "free",
+    "account_status": "active",
+    "open_tickets": 5,
+    "lifetime_value": 82.09
+  },
+  {
+    "id": "C018",
+    "name": "Rosa Thompson",
+    "email": "rosa.thompson@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 0,
+    "lifetime_value": 294.59
+  },
+  {
+    "id": "C019",
+    "name": "Samuel Young",
+    "email": "samuel.young@example.com",
+    "plan": "free",
+    "account_status": "active",
+    "open_tickets": 2,
+    "lifetime_value": 92.55
+  },
+  {
+    "id": "C020",
+    "name": "Tina Lee",
+    "email": "tina.lee@example.com",
+    "plan": "free",
+    "account_status": "pending",
+    "open_tickets": 5,
+    "lifetime_value": 150.45
+  },
+  {
+    "id": "C021",
+    "name": "Uma Gonzalez",
+    "email": "uma.gonzalez@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 5,
+    "lifetime_value": 311.0
+  },
+  {
+    "id": "C022",
+    "name": "Victor Hall",
+    "email": "victor.hall@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 4,
+    "lifetime_value": 276.72
+  },
+  {
+    "id": "C023",
+    "name": "Wendy Allen",
+    "email": "wendy.allen@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 4,
+    "lifetime_value": 318.54
+  },
+  {
+    "id": "C024",
+    "name": "Xavier King",
+    "email": "xavier.king@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 4,
+    "lifetime_value": 449.43
+  },
+  {
+    "id": "C025",
+    "name": "Yara Wright",
+    "email": "yara.wright@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 1,
+    "lifetime_value": 418.05
+  },
+  {
+    "id": "C026",
+    "name": "Zoe Scott",
+    "email": "zoe.scott@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 0,
+    "lifetime_value": 317.1
+  },
+  {
+    "id": "C027",
+    "name": "Ahmed Torres",
+    "email": "ahmed.torres@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 2,
+    "lifetime_value": 327.65
+  },
+  {
+    "id": "C028",
+    "name": "Beatriz Nguyen",
+    "email": "beatriz.nguyen@example.com",
+    "plan": "premium",
+    "account_status": "suspended",
+    "open_tickets": 5,
+    "lifetime_value": 872.64
+  },
+  {
+    "id": "C029",
+    "name": "Chen Hill",
+    "email": "chen.hill@example.com",
+    "plan": "free",
+    "account_status": "suspended",
+    "open_tickets": 5,
+    "lifetime_value": 192.7
+  },
+  {
+    "id": "C030",
+    "name": "David Flores",
+    "email": "david.flores@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 0,
+    "lifetime_value": 256.38
+  },
+  {
+    "id": "C031",
+    "name": "Emilia Green",
+    "email": "emilia.green@example.com",
+    "plan": "premium",
+    "account_status": "suspended",
+    "open_tickets": 4,
+    "lifetime_value": 930.58
+  },
+  {
+    "id": "C032",
+    "name": "Felipe Adams",
+    "email": "felipe.adams@example.com",
+    "plan": "premium",
+    "account_status": "active",
+    "open_tickets": 5,
+    "lifetime_value": 894.47
+  },
+  {
+    "id": "C033",
+    "name": "Gina Nelson",
+    "email": "gina.nelson@example.com",
+    "plan": "free",
+    "account_status": "active",
+    "open_tickets": 1,
+    "lifetime_value": 160.06
+  },
+  {
+    "id": "C034",
+    "name": "Hugo Baker",
+    "email": "hugo.baker@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 4,
+    "lifetime_value": 439.3
+  },
+  {
+    "id": "C035",
+    "name": "Isabel Mitchell",
+    "email": "isabel.mitchell@example.com",
+    "plan": "premium",
+    "account_status": "active",
+    "open_tickets": 0,
+    "lifetime_value": 982.38
+  },
+  {
+    "id": "C036",
+    "name": "Jorge Perez",
+    "email": "jorge.perez@example.com",
+    "plan": "premium",
+    "account_status": "suspended",
+    "open_tickets": 2,
+    "lifetime_value": 1061.28
+  },
+  {
+    "id": "C037",
+    "name": "Keiko Roberts",
+    "email": "keiko.roberts@example.com",
+    "plan": "free",
+    "account_status": "active",
+    "open_tickets": 0,
+    "lifetime_value": 150.49
+  },
+  {
+    "id": "C038",
+    "name": "Luca Turner",
+    "email": "luca.turner@example.com",
+    "plan": "free",
+    "account_status": "active",
+    "open_tickets": 4,
+    "lifetime_value": 35.92
+  },
+  {
+    "id": "C039",
+    "name": "Mia Phillips",
+    "email": "mia.phillips@example.com",
+    "plan": "premium",
+    "account_status": "active",
+    "open_tickets": 4,
+    "lifetime_value": 979.31
+  },
+  {
+    "id": "C040",
+    "name": "Nikita Campbell",
+    "email": "nikita.campbell@example.com",
+    "plan": "free",
+    "account_status": "active",
+    "open_tickets": 1,
+    "lifetime_value": 159.52
+  },
+  {
+    "id": "C041",
+    "name": "Omar Parker",
+    "email": "omar.parker@example.com",
+    "plan": "premium",
+    "account_status": "active",
+    "open_tickets": 5,
+    "lifetime_value": 1028.67
+  },
+  {
+    "id": "C042",
+    "name": "Priya Evans",
+    "email": "priya.evans@example.com",
+    "plan": "basic",
+    "account_status": "pending",
+    "open_tickets": 3,
+    "lifetime_value": 369.47
+  },
+  {
+    "id": "C043",
+    "name": "Rafael Edwards",
+    "email": "rafael.edwards@example.com",
+    "plan": "premium",
+    "account_status": "active",
+    "open_tickets": 0,
+    "lifetime_value": 927.02
+  },
+  {
+    "id": "C044",
+    "name": "Sofia Collins",
+    "email": "sofia.collins@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 1,
+    "lifetime_value": 272.93
+  },
+  {
+    "id": "C045",
+    "name": "Thomas Stewart",
+    "email": "thomas.stewart@example.com",
+    "plan": "free",
+    "account_status": "active",
+    "open_tickets": 0,
+    "lifetime_value": 33.54
+  },
+  {
+    "id": "C046",
+    "name": "Ursula Morris",
+    "email": "ursula.morris@example.com",
+    "plan": "premium",
+    "account_status": "suspended",
+    "open_tickets": 1,
+    "lifetime_value": 886.3
+  },
+  {
+    "id": "C047",
+    "name": "Valentina Rogers",
+    "email": "valentina.rogers@example.com",
+    "plan": "free",
+    "account_status": "active",
+    "open_tickets": 5,
+    "lifetime_value": 144.02
+  },
+  {
+    "id": "C048",
+    "name": "William Reed",
+    "email": "william.reed@example.com",
+    "plan": "premium",
+    "account_status": "active",
+    "open_tickets": 3,
+    "lifetime_value": 978.71
+  },
+  {
+    "id": "C049",
+    "name": "Xenia Cook",
+    "email": "xenia.cook@example.com",
+    "plan": "premium",
+    "account_status": "active",
+    "open_tickets": 3,
+    "lifetime_value": 892.29
+  },
+  {
+    "id": "C050",
+    "name": "Yusuf Morgan",
+    "email": "yusuf.morgan@example.com",
+    "plan": "basic",
+    "account_status": "active",
+    "open_tickets": 0,
+    "lifetime_value": 418.68
+  }
+]

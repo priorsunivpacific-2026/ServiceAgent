@@ -1,0 +1,397 @@
+[
+  {
+    "id": "FAQ001",
+    "question": "How long does standard shipping take?",
+    "answer": "Standard shipping takes 5–7 business days. Expedited shipping is available at checkout for 2–3 business days.",
+    "category": "shipping",
+    "keywords": [
+      "shipping",
+      "delivery",
+      "how long",
+      "days",
+      "standard",
+      "expedited",
+      "fast"
+    ]
+  },
+  {
+    "id": "FAQ002",
+    "question": "Do you offer free shipping?",
+    "answer": "Yes! Orders over $50 qualify for free standard shipping within the continental US.",
+    "category": "shipping",
+    "keywords": [
+      "free shipping",
+      "free",
+      "shipping cost",
+      "charges",
+      "50"
+    ]
+  },
+  {
+    "id": "FAQ003",
+    "question": "How can I track my order?",
+    "answer": "Use the tracking number from your confirmation email on our website or the carrier's site. You can also ask me to look it up for you.",
+    "category": "shipping",
+    "keywords": [
+      "track",
+      "tracking",
+      "where is",
+      "locate",
+      "find order"
+    ]
+  },
+  {
+    "id": "FAQ004",
+    "question": "Do you ship internationally?",
+    "answer": "We currently ship to the US, Canada, and Mexico. International orders may take 10–21 business days.",
+    "category": "shipping",
+    "keywords": [
+      "international",
+      "country",
+      "outside US",
+      "global",
+      "canada",
+      "mexico"
+    ]
+  },
+  {
+    "id": "FAQ005",
+    "question": "My package is delayed. What should I do?",
+    "answer": "Delays happen due to weather or high demand. If your package is more than 3 days late, contact us and we'll investigate with the carrier.",
+    "category": "shipping",
+    "keywords": [
+      "delayed",
+      "late",
+      "overdue",
+      "stuck",
+      "not arrived",
+      "missing"
+    ]
+  },
+  {
+    "id": "FAQ006",
+    "question": "Can I change my shipping address after placing an order?",
+    "answer": "Address changes are possible within 2 hours of placing the order. After that, contact support immediately — we'll try to redirect it.",
+    "category": "shipping",
+    "keywords": [
+      "change address",
+      "wrong address",
+      "update address",
+      "redirect"
+    ]
+  },
+  {
+    "id": "FAQ007",
+    "question": "What is your return policy?",
+    "answer": "We accept returns within 30 days of delivery for unused items in original packaging. Simply start a return from your order page.",
+    "category": "returns",
+    "keywords": [
+      "return",
+      "return policy",
+      "send back",
+      "refund",
+      "30 days"
+    ]
+  },
+  {
+    "id": "FAQ008",
+    "question": "How do I initiate a return?",
+    "answer": "Go to My Orders, select the order, click 'Start Return', and follow the prompts. A prepaid return label will be emailed to you.",
+    "category": "returns",
+    "keywords": [
+      "how to return",
+      "start return",
+      "initiate",
+      "return label",
+      "process"
+    ]
+  },
+  {
+    "id": "FAQ009",
+    "question": "When will I receive my refund?",
+    "answer": "Refunds are processed within 3–5 business days of receiving the return. Credit card refunds may take an additional 3–5 days to appear.",
+    "category": "returns",
+    "keywords": [
+      "refund",
+      "money back",
+      "credit",
+      "when refund",
+      "refund time"
+    ]
+  },
+  {
+    "id": "FAQ010",
+    "question": "Can I exchange an item instead of returning it?",
+    "answer": "Yes! During the return process, select 'Exchange' instead of 'Refund' and choose your replacement item.",
+    "category": "returns",
+    "keywords": [
+      "exchange",
+      "swap",
+      "replace",
+      "different item",
+      "wrong size"
+    ]
+  },
+  {
+    "id": "FAQ011",
+    "question": "What if my item arrived damaged?",
+    "answer": "We're sorry! Take a photo of the damage and contact support within 48 hours. We'll send a replacement at no cost.",
+    "category": "returns",
+    "keywords": [
+      "damaged",
+      "broken",
+      "defective",
+      "arrived broken",
+      "not working"
+    ]
+  },
+  {
+    "id": "FAQ012",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept Visa, Mastercard, American Express, PayPal, and Apple Pay.",
+    "category": "billing",
+    "keywords": [
+      "payment",
+      "pay",
+      "visa",
+      "mastercard",
+      "paypal",
+      "credit card",
+      "methods"
+    ]
+  },
+  {
+    "id": "FAQ013",
+    "question": "Why was my card declined?",
+    "answer": "Declines can occur due to insufficient funds, incorrect billing address, or security holds. Contact your bank or try a different payment method.",
+    "category": "billing",
+    "keywords": [
+      "card declined",
+      "declined",
+      "payment failed",
+      "error",
+      "not accepted"
+    ]
+  },
+  {
+    "id": "FAQ014",
+    "question": "How do I update my billing information?",
+    "answer": "Go to Account Settings > Payment Methods to add, edit, or remove payment options.",
+    "category": "billing",
+    "keywords": [
+      "update billing",
+      "change card",
+      "billing info",
+      "payment method",
+      "edit"
+    ]
+  },
+  {
+    "id": "FAQ015",
+    "question": "Can I get an invoice for my purchase?",
+    "answer": "Yes. Go to Order History, select the order, and click 'Download Invoice'. Invoices are available in PDF format.",
+    "category": "billing",
+    "keywords": [
+      "invoice",
+      "receipt",
+      "pdf",
+      "download",
+      "tax"
+    ]
+  },
+  {
+    "id": "FAQ016",
+    "question": "Do you offer payment plans?",
+    "answer": "We offer Buy Now Pay Later through Klarna for orders over $100. Select Klarna at checkout to see your options.",
+    "category": "billing",
+    "keywords": [
+      "payment plan",
+      "installments",
+      "klarna",
+      "buy now pay later",
+      "monthly"
+    ]
+  },
+  {
+    "id": "FAQ017",
+    "question": "The app keeps crashing. What can I do?",
+    "answer": "Try clearing the app cache, updating to the latest version, or reinstalling. If it persists, contact support with your device model and OS version.",
+    "category": "technical",
+    "keywords": [
+      "crash",
+      "app",
+      "not working",
+      "bug",
+      "error",
+      "freeze"
+    ]
+  },
+  {
+    "id": "FAQ018",
+    "question": "How do I reset my password?",
+    "answer": "Click 'Forgot Password' on the login page. A reset link valid for 24 hours will be sent to your registered email.",
+    "category": "technical",
+    "keywords": [
+      "password",
+      "reset",
+      "forgot password",
+      "can't login",
+      "access"
+    ]
+  },
+  {
+    "id": "FAQ019",
+    "question": "Why is the website so slow?",
+    "answer": "Try clearing your browser cache, disabling extensions, or using a different browser. Check our status page for any ongoing incidents.",
+    "category": "technical",
+    "keywords": [
+      "slow",
+      "website",
+      "load",
+      "performance",
+      "status"
+    ]
+  },
+  {
+    "id": "FAQ020",
+    "question": "How do I enable two-factor authentication?",
+    "answer": "Go to Account Settings > Security > Two-Factor Authentication and follow the setup instructions. We support authenticator apps and SMS.",
+    "category": "technical",
+    "keywords": [
+      "two-factor",
+      "2fa",
+      "security",
+      "authenticator",
+      "verify"
+    ]
+  },
+  {
+    "id": "FAQ021",
+    "question": "I'm not receiving emails from you.",
+    "answer": "Check your spam folder first. Add no-reply@ourstore.com to your contacts. If still missing, verify your email address in Account Settings.",
+    "category": "technical",
+    "keywords": [
+      "email",
+      "not receiving",
+      "no email",
+      "spam",
+      "confirmation"
+    ]
+  },
+  {
+    "id": "FAQ022",
+    "question": "How do I create an account?",
+    "answer": "Click 'Sign Up' at the top of our homepage. You'll need a valid email address and a password with at least 8 characters.",
+    "category": "account",
+    "keywords": [
+      "create account",
+      "sign up",
+      "register",
+      "new account"
+    ]
+  },
+  {
+    "id": "FAQ023",
+    "question": "How do I delete my account?",
+    "answer": "We're sad to see you go! Go to Account Settings > Privacy > Delete Account. Note: this is irreversible and removes all your data.",
+    "category": "account",
+    "keywords": [
+      "delete account",
+      "close account",
+      "remove",
+      "deactivate",
+      "cancel"
+    ]
+  },
+  {
+    "id": "FAQ024",
+    "question": "Can I have multiple accounts?",
+    "answer": "Each email address can only have one account. Creating duplicate accounts may result in suspension of all associated accounts.",
+    "category": "account",
+    "keywords": [
+      "multiple accounts",
+      "two accounts",
+      "another account",
+      "duplicate"
+    ]
+  },
+  {
+    "id": "FAQ025",
+    "question": "How do I upgrade my plan?",
+    "answer": "Go to Account Settings > Subscription and choose the plan that fits your needs. Upgrades take effect immediately; billing is prorated.",
+    "category": "account",
+    "keywords": [
+      "upgrade",
+      "plan",
+      "premium",
+      "subscription",
+      "change plan"
+    ]
+  },
+  {
+    "id": "FAQ026",
+    "question": "What are the benefits of a Premium plan?",
+    "answer": "Premium members get free expedited shipping, priority customer support, exclusive discounts, and early access to new products.",
+    "category": "account",
+    "keywords": [
+      "premium",
+      "benefits",
+      "perks",
+      "what do I get",
+      "features"
+    ]
+  },
+  {
+    "id": "FAQ027",
+    "question": "My account has been suspended. Why?",
+    "answer": "Accounts are suspended for policy violations, payment issues, or suspicious activity. Contact support to review your case.",
+    "category": "account",
+    "keywords": [
+      "suspended",
+      "banned",
+      "disabled",
+      "blocked",
+      "access denied"
+    ]
+  },
+  {
+    "id": "FAQ028",
+    "question": "How do I update my personal information?",
+    "answer": "Go to Account Settings > Profile to update your name, phone number, email address, or shipping addresses.",
+    "category": "account",
+    "keywords": [
+      "update info",
+      "change name",
+      "personal information",
+      "profile",
+      "address"
+    ]
+  },
+  {
+    "id": "FAQ029",
+    "question": "Is my data safe with you?",
+    "answer": "Yes. We use 256-bit SSL encryption and never sell your data to third parties. Read our full Privacy Policy for details.",
+    "category": "account",
+    "keywords": [
+      "data",
+      "privacy",
+      "safe",
+      "security",
+      "gdpr",
+      "information"
+    ]
+  },
+  {
+    "id": "FAQ030",
+    "question": "How do I cancel my subscription?",
+    "answer": "Go to Account Settings > Subscription > Cancel Subscription. Your benefits continue until the end of the current billing period.",
+    "category": "account",
+    "keywords": [
+      "cancel",
+      "subscription",
+      "unsubscribe",
+      "stop",
+      "end plan"
+    ]
+  }
+]

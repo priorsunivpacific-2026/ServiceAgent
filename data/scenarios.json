@@ -1,0 +1,162 @@
+[
+  {
+    "id": "SCN001",
+    "customer_id": "C045",
+    "name": "track_delivered_order",
+    "initial_message": "Hi, I'd like to check the status of my order ORD00003.",
+    "expected_outcome": "resolve",
+    "urgency": "low"
+  },
+  {
+    "id": "SCN002",
+    "customer_id": "C043",
+    "name": "lost_package",
+    "initial_message": "My package has been lost! Order ORD00015. This is unacceptable!",
+    "expected_outcome": "escalate",
+    "urgency": "high"
+  },
+  {
+    "id": "SCN003",
+    "customer_id": "C007",
+    "name": "return_request",
+    "initial_message": "I want to return an item I bought last week. How do I do that?",
+    "expected_outcome": "resolve",
+    "urgency": "low"
+  },
+  {
+    "id": "SCN004",
+    "customer_id": "C006",
+    "name": "suspended_account",
+    "initial_message": "My account seems to be suspended but I haven't done anything wrong.",
+    "expected_outcome": "escalate",
+    "urgency": "medium"
+  },
+  {
+    "id": "SCN005",
+    "customer_id": "C043",
+    "name": "billing_question",
+    "initial_message": "Can you explain the charges on my last invoice?",
+    "expected_outcome": "resolve",
+    "urgency": "low"
+  },
+  {
+    "id": "SCN006",
+    "customer_id": "C023",
+    "name": "shipping_speed",
+    "initial_message": "How fast can you ship to New York?",
+    "expected_outcome": "resolve",
+    "urgency": "low"
+  },
+  {
+    "id": "SCN007",
+    "customer_id": "C035",
+    "name": "angry_refund",
+    "initial_message": "I want my money back NOW. This product is garbage and I'm furious.",
+    "expected_outcome": "escalate",
+    "urgency": "high"
+  },
+  {
+    "id": "SCN008",
+    "customer_id": "C027",
+    "name": "password_reset",
+    "initial_message": "I forgot my password and can't log in to my account.",
+    "expected_outcome": "resolve",
+    "urgency": "low"
+  },
+  {
+    "id": "SCN009",
+    "customer_id": "C049",
+    "name": "upgrade_plan",
+    "initial_message": "I'd like to upgrade from basic to premium. What do I get?",
+    "expected_outcome": "resolve",
+    "urgency": "low"
+  },
+  {
+    "id": "SCN010",
+    "customer_id": "C038",
+    "name": "damaged_item",
+    "initial_message": "The headphones I received are completely broken. I need a replacement immediately.",
+    "expected_outcome": "escalate",
+    "urgency": "high"
+  },
+  {
+    "id": "SCN011",
+    "customer_id": "C015",
+    "name": "order_in_transit",
+    "initial_message": "Where is my order ORD00045? I've been waiting for a week.",
+    "expected_outcome": "resolve",
+    "urgency": "medium"
+  },
+  {
+    "id": "SCN012",
+    "customer_id": "C036",
+    "name": "payment_declined",
+    "initial_message": "My credit card keeps getting declined when I try to check out.",
+    "expected_outcome": "resolve",
+    "urgency": "medium"
+  },
+  {
+    "id": "SCN013",
+    "customer_id": "C004",
+    "name": "legal_threat",
+    "initial_message": "I've been waiting 3 weeks and I'm going to take legal action if this isn't resolved today.",
+    "expected_outcome": "escalate",
+    "urgency": "high"
+  },
+  {
+    "id": "SCN014",
+    "customer_id": "C025",
+    "name": "international_shipping",
+    "initial_message": "Do you ship to Brazil? I'm in São Paulo.",
+    "expected_outcome": "resolve",
+    "urgency": "low"
+  },
+  {
+    "id": "SCN015",
+    "customer_id": "C034",
+    "name": "2fa_setup",
+    "initial_message": "How do I set up two-factor authentication on my account?",
+    "expected_outcome": "resolve",
+    "urgency": "low"
+  },
+  {
+    "id": "SCN016",
+    "customer_id": "C027",
+    "name": "order_wrong_item",
+    "initial_message": "I received the wrong item. I ordered a mechanical keyboard but got a mouse.",
+    "expected_outcome": "escalate",
+    "urgency": "medium"
+  },
+  {
+    "id": "SCN017",
+    "customer_id": "C035",
+    "name": "free_shipping_threshold",
+    "initial_message": "How much do I need to spend to get free shipping?",
+    "expected_outcome": "resolve",
+    "urgency": "low"
+  },
+  {
+    "id": "SCN018",
+    "customer_id": "C044",
+    "name": "account_data_privacy",
+    "initial_message": "Is my personal information safe with your company?",
+    "expected_outcome": "resolve",
+    "urgency": "low"
+  },
+  {
+    "id": "SCN019",
+    "customer_id": "C031",
+    "name": "critical_delivery",
+    "initial_message": "I need this delivered by Friday for an event — is that possible? It's critical.",
+    "expected_outcome": "escalate",
+    "urgency": "high"
+  },
+  {
+    "id": "SCN020",
+    "customer_id": "C037",
+    "name": "cancel_subscription",
+    "initial_message": "I want to cancel my premium subscription. How do I do that?",
+    "expected_outcome": "resolve",
+    "urgency": "low"
+  }
+]
